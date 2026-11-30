@@ -1,0 +1,8 @@
+# Audit Paris–Lyon — 30 novembre 2026
+
+Référence GSC Web du 1 au 28 novembre : 15 impressions, 0 clic, position 28,5. Requêtes : déménagement de paris vers lyon (10/0/29,6), déménager de paris vers lyon (5/0/26,4).
+Indexation vérifiée : indexée, dernier crawl 1 octobre 2026 à 15:05:50, smartphone, récupération réussie, exploration/indexation autorisées, canoniques déclarée et choisie avec www. Origine Longue distance, sitemap reconnu.
+Maillage Longue distance vers Paris–Lyon existant conservé ; retour contextuel Paris–Lyon vers Longue distance existant conservé. Pas de duplication du contenu générique national.
+Corrections : responsabilités administratives de stationnement confirmées, frais/signalisation au devis et aucune garantie de place ; délai postal non retrouvé dans la source actuelle retiré dans l’introduction et la FAQ ; comparatif et formulaire ciblés par leurs ancres ; responsabilités électriques/fluides client et formules précisées ; stockage et calendrier conditionnels. Aucune promesse de délai de transport, groupage ou tarif fixe ajoutée.
+Source municipale vérifiée le 30 novembre : https://www.lyon.fr/demarche/stationnement/reserver-un-emplacement-pour-le-stationnement-temporaire-de-vehicules — demande en ligne au moins une semaine avant. Aucun tarif municipal recopié.
+Validation : TypeScript, audit:site, compilation et audit des 161 pages/126 fragments réussis. Contrôle HTML : H1 unique, canonique, responsabilités, comparatif, devis, liens réciproques Longue distance et retrait de la modalité postale confirmés. Ancres cibles présentes. Modifications préexistantes sitemap/sectorMetadata exclues du commit.
