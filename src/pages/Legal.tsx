@@ -49,7 +49,7 @@ const Legal: React.FC = () => {
 
           <section className="mb-10">
             <h2 className="text-xl font-bold text-brand-900 mb-4">5. Conception et réalisation</h2>
-            <p>Conception et réalisation du site par A. Hachour.</p>
+            <p>Conception et réalisation du site : <a href="https://vsw-digital.fr/etude-de-cas-marne-transdem" className="underline">VSW Digital</a>, 78 avenue des Champs-Élysées, 75008 Paris</p>
             <p>Contact : vsw.contact@gmail.com | 06 51 46 02 57</p>
           </section>
         </div>

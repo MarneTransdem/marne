@@ -50,6 +50,7 @@ export const Footer = () => (
       </div>
       <div className="premium-footer-bottom">
         <p>© {new Date().getFullYear()} {CONTACT.name}. Solutions de mobilité professionnelle.</p>
+        <p className="premium-footer-credit">Site réalisé par <a href="https://vsw-digital.fr/" title="VSW Digital, agence web à Paris">VSW Digital</a></p>
         <nav aria-label="Informations légales"><Link to="/mentions-legales">Mentions légales</Link><Link to="/politique-de-confidentialite">Confidentialité</Link><a href="/sitemap.xml">Sitemap</a></nav>
       </div>
     </div>
