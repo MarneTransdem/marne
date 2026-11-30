@@ -31,7 +31,7 @@ const TransfertLaboratoire: React.FC = () => {
   return (
     <div className="bg-white">
       <SEO 
-        title="Transfert de Laboratoires & Médical Paris | Marne Transdem"
+        title="Transfert de laboratoire Paris | Marne Transdem"
         description="Transfert de laboratoire à Paris : préparez l’inventaire du mobilier et des appareils, les accès et le calendrier pour faire étudier votre demande de devis."
         canonical={path}
         schema={[
@@ -67,9 +67,14 @@ const TransfertLaboratoire: React.FC = () => {
               Vous préparez un transfert de laboratoire à Paris ou en Île-de-France ? Présentez à Marne Transdem votre inventaire, les contraintes des locaux et le calendrier envisagé pour étudier les prestations de déménagement adaptées à votre projet.
             </p>
 
+            <p className="text-base text-slate-300 mb-8 leading-relaxed max-w-3xl">
+              La demande porte sur l’étude du déménagement du mobilier et des appareils.
+              Elle ne confirme pas le transport de produits dangereux, d’échantillons biologiques ou de biens sous température contrôlée.
+              Les opérations techniques et les intervenants nécessaires doivent être définis avant tout engagement.
+            </p>
             <div className="flex flex-col sm:flex-row gap-5">
-              <Link to="/demande-de-devis" className="bg-accent text-brand-900 px-10 py-5 rounded-full font-bold text-lg hover:bg-accent-hover shadow-xl flex items-center justify-center gap-3 group transition-all italic underline-none">
-                Devis spécialisé labo
+              <Link to="/demande-de-devis#formulaire-devis" className="bg-accent text-brand-900 px-10 py-5 rounded-full font-bold text-lg hover:bg-accent-hover shadow-xl flex items-center justify-center gap-3 group transition-all italic underline-none">
+                Décrire mon projet de transfert
                 <ArrowRight size={22} className="group-hover:translate-x-1 transition-transform" />
               </Link>
               <a href={`tel:${CONTACT.phone.replace(/\s/g, '')}`} className="bg-white/10 text-white border border-white/20 px-10 py-5 rounded-full font-bold text-lg hover:bg-white hover:text-brand-900 transition-all flex items-center justify-center gap-3 shadow-sm backdrop-blur-sm italic">
@@ -95,6 +100,12 @@ const TransfertLaboratoire: React.FC = () => {
                 </p>
                 <p>
                   Précisez les étages, les caractéristiques des ascenseurs ou monte-charges, la distance de portage et les créneaux autorisés. Avec votre responsable de laboratoire, identifiez les appareils à préparer avant enlèvement et les intervenants chargés de leur remise en service. Faites définir au devis les protections, la manutention et les étapes retenues.
+                </p>
+                <p>
+                  Distinguez le mobilier des locaux avec notre <Link to="/demenagement-entreprises-paris" className="underline text-brand-900">offre de déménagement d’entreprise</Link>
+                  et les postes, écrans et périphériques avec la <Link to="/transfert-informatique-paris" className="underline text-brand-900">préparation du transport informatique</Link>.
+                  La déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge ;
+                  la maintenance, les réglages et la remise en service sont à organiser avec vos intervenants techniques.
                 </p>
               </div>
             </div>
@@ -126,7 +137,7 @@ const TransfertLaboratoire: React.FC = () => {
             Transmettez la liste des éléments à déplacer, vos contraintes d’accès et vos dates pour faire préciser le périmètre du transfert.
           </p>
           <div className="flex flex-wrap justify-center gap-6 italic">
-            <Link to="/demande-de-devis" className="bg-accent text-brand-900 px-12 py-5 rounded-full font-bold text-lg hover:bg-accent-hover transition-all shadow-xl shadow-accent/20 italic underline-none">
+            <Link to="/demande-de-devis#formulaire-devis" className="bg-accent text-brand-900 px-12 py-5 rounded-full font-bold text-lg hover:bg-accent-hover transition-all shadow-xl shadow-accent/20 italic underline-none">
               Demander mon devis
             </Link>
             <a href={`tel:${CONTACT.phone.replace(/\s/g, '')}`} className="bg-white/10 text-white border border-white/20 px-10 py-5 rounded-full font-bold text-lg hover:bg-white hover:text-brand-900 transition-all flex items-center justify-center gap-3 backdrop-blur-sm italic">
@@ -165,7 +176,7 @@ const TransfertLaboratoire: React.FC = () => {
           <div className="flex flex-wrap justify-center gap-x-10 gap-y-6 text-[10px] font-black uppercase tracking-[0.2em] text-slate-400 italic font-sans italic transition-all underline-none">
             <Link to="/transfert-industriel-paris" className="hover:text-accent transition-all italic">Logistique Industrielle</Link>
             <Link to="/demenagement-entreprises-paris" className="hover:text-accent transition-all italic underline decoration-accent/30 decoration-2 italic font-sans italic transition-all italic grayscale-0">Transfert Pro Paris</Link>
-            <Link to="/transfert-informatique-paris" className="hover:text-accent transition-all italic">Transfert IT & Serveurs</Link>
+            <Link to="/transfert-informatique-paris" className="hover:text-accent transition-all italic">Transport du matériel informatique</Link>
             <Link to="/gestion-archives-paris" className="hover:text-accent transition-all italic">Transfert d’archives</Link>
             <Link to="/contact" className="hover:text-accent transition-all italic font-sans italic transition-all italic">Contacter Marne Transdem</Link>
           </div>
