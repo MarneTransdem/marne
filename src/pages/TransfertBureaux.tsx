@@ -200,6 +200,7 @@ const TransfertBureaux: React.FC = () => {
           <p className="text-slate-600 leading-relaxed mb-4">
             Pour comparer les propositions, transmettez le même inventaire et les mêmes contraintes à chaque prestataire.
             Pour les dossiers papier, préparez le nombre de cartons, leur repérage et les pièces de réception avec notre page <Link to="/gestion-archives-paris#transport-archives" className="text-brand-900 underline">transport et transfert d’archives</Link>.
+            Pour un <Link to="/demenagement-argenteuil" className="text-brand-900 underline">déménagement de bureaux à Argenteuil</Link>, précisez aussi le stationnement et les accès à chaque implantation.
             Notre <Link to="/blog/demenagement-entreprise-paris-checklist" className="text-brand-900 underline">checklist de déménagement d’entreprise</Link> vous aide à organiser les étapes avec vos équipes.
           </p>
           <p className="text-slate-600 leading-relaxed">

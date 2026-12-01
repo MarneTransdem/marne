@@ -233,27 +233,28 @@ export const sectorsData: Sector[] = [
     "slug": "argenteuil",
     "name": "Argenteuil",
     "type": "local",
-    "seoTitle": "Déménagement Argenteuil | Appartements & Bureaux | Marne Transdem",
-    "seoDescription": "Besoin d'un déménageur à Argenteuil (95100) ? Marne Transdem gère vos déménagements de maisons, appartements, bureaux et commerces. Devis Gratuit.",
+    "seoTitle": "Déménagement Argenteuil : bureaux et devis | Marne Transdem",
+    "seoDescription": "Déménagement de bureaux ou de logement à Argenteuil : préparez inventaire, accès et stationnement. Décrivez votre projet et demandez un devis gratuit.",
     "seoImage": null,
-    "heroSubtitle": "Déménagements d’appartements, maisons, bureaux et commerces à proximité de Paris et des Hauts-de-Seine. expertise locale pour une transition sereine.",
+    "heroSubtitle": "À Argenteuil (95100), préparez le transfert de vos bureaux ou le déménagement de votre logement : inventaire, accès aux deux adresses et prestations à préciser au devis.",
     "introParagraphs": [
-      "Argenteuil est une ville en pleine mutation, offrant un cadre de vie dynamique à deux pas de Paris et des Hauts-de-Seine. Qu'il s'agisse de quartiers historiques ou de zones d'activités, votre déménagement dans cette commune demande une préparation rigoureuse.",
-      "Chez <strong>Marne Transdem</strong>, nous connaissons le terrain argenteuillais. Nous anticipons les contraintes d'accès propres à chaque adresse pour vous proposer des solutions de déménagement personnalisées : véhicules adaptés, usage de monte-meubles, gestion administrative du stationnement.",
-      "Que vous soyez un particulier emménageant dans un nouvel appartement ou une entreprise transférant ses locaux, nos équipes assurent une transition sans faille, de l'emballage sécurisé à l'installation finale."
+      "Pour un <strong>déménagement de bureaux à Argenteuil</strong>, recensez bureaux, sièges, armoires et cartons par pièce de destination. Relevez les dimensions des meubles encombrants, les étages, les ascenseurs utilisables et la distance entre le camion et chaque entrée. Précisez les créneaux autorisés par les deux immeubles et votre interlocuteur sur place. Notre page <a href=\"/transfert-bureaux-paris\" class=\"text-accent hover:underline\">transfert de bureaux</a> détaille la préparation du mobilier et du plan d’étiquetage ; pour une boutique ou d’autres locaux, consultez l’offre <a href=\"/demenagement-entreprises-paris\" class=\"text-accent hover:underline\">déménagement d’entreprise</a>.",
+      "Distinguez dans votre inventaire les postes, écrans et périphériques des dossiers papier. Le <a href=\"/transfert-informatique-paris\" class=\"text-accent hover:underline\">transport du matériel informatique</a> concerne la protection et la manutention prévues au devis : la déconnexion, la reconnexion, la configuration et les tests restent à organiser par vos équipes ou votre prestataire informatique. Pour le <a href=\"/gestion-archives-paris#transport-archives\" class=\"text-accent hover:underline\">transfert des archives</a>, indiquez le nombre de cartons, leur repérage et les pièces de réception. La date et les prestations sont à convenir ; aucune continuité d’activité sans interruption n’est garantie.",
+      "Pour un logement comme pour des bureaux, utilisez le <a href=\"/calculateur-volume\" class=\"text-accent hover:underline\">calculateur de volume en m³</a> comme première estimation, puis comparez les <a href=\"/formules-demenagement#comparatif-formules\" class=\"text-accent hover:underline\">prestations des formules</a> avec votre inventaire. Précisez qui prépare les cartons et les meubles ; la déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge. Signalez les passages étroits et les biens dont le passage en escalier semble difficile : un monte-meuble éventuel nécessite une étude des ouvertures, de l’emprise au sol et des autorisations.",
+      "Le <a href=\"https://www.argenteuil.fr/sites/default/files/media/downloads/demande-dautorisation-de-demenagement-et-emmenagement.pdf\" class=\"text-accent hover:underline\">formulaire municipal de déménagement à Argenteuil</a> distingue le stationnement d’un véhicule sur le domaine public et un éventuel blocage de rue ; il mentionne une taxe de voirie. Marne Transdem prend en charge la demande administrative au chargement et à la livraison. Faites préciser au devis les frais éventuels et l’organisation de la signalisation, selon les prescriptions reçues. Le dépôt de la demande ne garantit ni l’autorisation ni la disponibilité de l’emplacement. Transmettez les deux adresses et vos dates souhaitées pour <a href=\"/demande-de-devis#formulaire-devis\" class=\"text-accent hover:underline\">préparer votre devis à Argenteuil</a>."
     ],
     "faqs": [
       {
-        "q": "Quelles sont les spécificités d'un déménagement à Argenteuil ?",
-        "a": "Argenteuil est une ville dense, riche en habitations diverses, de l'ancien au moderne. Nous adaptons notre logistique en fonction de l'accessibilité de votre adresse, avec une expertise dans la gestion des parkings et des accès complexes notamment pour les résidences."
+        "q": "Quelles informations préparer pour un transfert de bureaux à Argenteuil ?",
+        "a": "Recensez le mobilier, les postes de travail, les écrans et les cartons d’archives par pièce de destination. Précisez les accès aux deux adresses, les étages, les ascenseurs et les créneaux de manutention autorisés. Signalez dimensions et masses connues des équipements particuliers pour faire confirmer leur prise en charge au devis."
       },
       {
         "q": "Comment Marne Transdem gère le stationnement à Argenteuil (95100) ?",
-        "a": "Nous effectuons les démarches administratives pour l'Autorisation d'Occupation Temporaire (AOT) à la Mairie d'Argenteuil et installons la signalétique 48h à l'avance pour garantir l'emplacement de nos véhicules et monte-meubles."
+        "a": "Marne Transdem prend en charge la demande administrative au chargement et à la livraison. Le formulaire municipal prévoit le stationnement sur le domaine public et, si nécessaire, le blocage de rue. Les frais éventuels et la signalisation sont à préciser au devis selon les prescriptions de la mairie. Une demande déposée ne garantit pas un emplacement disponible ni une autorisation délivrée."
       },
       {
         "q": "Proposez-vous des services pour le transfert de locaux professionnels à Argenteuil ?",
-        "a": "Oui, nous accompagnons les entreprises, bureaux et commerces pour leur déménagement à Argenteuil, en proposant une logistique rigoureuse pour minimiser l'interruption de votre activité."
+        "a": "Oui, selon les prestations convenues au devis : protection, manutention et transport du mobilier et des biens recensés. Pour les bureaux, prévoyez un inventaire et un plan de répartition à l’arrivée. La déconnexion et la reconnexion des appareils restent à votre charge ; configuration, maintenance et remise en service informatique ne sont pas incluses dans le transport."
       },
       {
         "q": "Comment planifier mon chiffrage gratuit pour un projet à Argenteuil ?",
