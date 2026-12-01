@@ -8153,7 +8153,10 @@ export const sectorsData: Sector[] = [
     "seoImage": null,
     "heroSubtitle": "Marne Transdem accompagne les particuliers et les entreprises dans leurs projets de déménagement depuis Paris ou l’Île-de-France vers Marseille, avec une organisation adaptée à la distance.",
     "introParagraphs": [
-      "Qu'il s'agisse de transporter votre mobilier, vos <span class=\"font-bold text-slate-700 tracking-tight italic\">cartons</span> ou vos objets fragiles, notre logistique s'adapte à la <span class=\"font-bold text-slate-700 tracking-tight italic\">distance</span>. Nous étudions avec soin les accès au départ en région parisienne et à l'arrivée dans la cité phocéenne pour garantir une prestation sans faille quelle que soit la formule choisie."
+      "Pour votre <strong>déménagement de Paris vers Marseille</strong>, décrivez séparément le chargement en Île-de-France et la livraison à Marseille. Indiquez les adresses exactes, l’arrondissement d’arrivée, les étages, les dimensions des ascenseurs et les passages dans les escaliers. Signalez une cour, des marches, une voie à accès limité et la distance entre le camion et l’entrée. Pour une commune voisine de Marseille, vérifiez ses propres démarches.",
+      "Recensez meubles, cartons et biens conservés dans les annexes avec le <a href=\"/calculateur-volume\" class=\"text-accent hover:underline\">calculateur de volume en m³</a>. Ajoutez les dimensions des objets encombrants, puis comparez les <a href=\"/formules-demenagement#comparatif-formules\" class=\"text-accent hover:underline\">prestations Économique, Standard et Luxe</a> pour répartir l’emballage, le déballage et le démontage. La déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge.",
+      "À Marseille, la <a href=\"https://formulaires.mes-demarches.marseille.fr/autorisation-sur-la-voie-publique/demenagement/\" class=\"text-accent hover:underline\">démarche municipale de stationnement pour déménagement</a> indique une demande complète 15 jours avant la date prévue. Une aire piétonne relève d’un parcours spécifique signalé sur cette page : vérifiez la procédure adaptée à votre adresse. Marne Transdem prend en charge la demande administrative au chargement et à la livraison selon les procédures applicables ; les frais éventuels et les modalités d’affichage ou de signalisation sont à préciser au devis. Le dépôt ne garantit ni l’autorisation ni une place libre.",
+      "Pour organiser votre <a href=\"/demenagement-longue-distance\" class=\"text-accent hover:underline\">déménagement longue distance</a>, communiquez votre période souhaitée, les créneaux d’accès aux deux logements et la disponibilité des clés. Les dates de chargement et de livraison doivent être confirmées avec l’équipe avant votre déplacement personnel ; la demande ne vaut pas réservation. Si les logements ne sont pas disponibles aux mêmes dates, faites étudier le <a href=\"/garde-meuble-paris\" class=\"text-accent hover:underline\">stockage intermédiaire et les transports associés</a>. Transmettez ces informations pour <a href=\"/demande-de-devis#formulaire-devis\" class=\"text-accent hover:underline\">préparer votre devis Paris–Marseille</a>."
     ],
     "faqs": [
       {
@@ -8170,15 +8173,19 @@ export const sectorsData: Sector[] = [
       },
       {
         "q": "Quelle formule choisir pour un déménagement de Paris vers Marseille ?",
-        "a": "La formule dépend de votre budget, du temps disponible pour préparer vos cartons et du niveau d’accompagnement souhaité. La formule Économique convient si vous préparez une grande partie de vos affaires, la formule Standard offre un équilibre entre autonomie et accompagnement, et la formule Luxe permet de déléguer davantage selon la prestation choisie."
+        "a": "Choisissez les tâches à déléguer plutôt qu’un niveau de confort supposé. En Économique, vous préparez et déballez vos cartons et démontez/remontez vos meubles. En Standard, la prise en charge du fragile et le démontage/remontage sont précisés au devis. En Luxe, l’emballage est complet et le déballage du non-fragile est sur demande. Les prestations retenues figurent au devis ; la déconnexion/reconnexion électrique et des fluides reste à votre charge."
       },
       {
         "q": "Peut-on prévoir un garde-meuble lors d’un déménagement Paris Marseille ?",
-        "a": "Oui, une solution de stockage peut être utile si les dates de départ et d’arrivée ne coïncident pas, si vous réalisez des travaux ou si vous avez besoin d’une transition avant l’installation définitive."
+        "a": "Signalez le décalage entre la restitution du logement de départ et la remise des clés à Marseille. La durée de stockage, les conditions de garde-meuble et les transports associés sont à étudier avant confirmation. La demande ne garantit pas une disponibilité ni une date de livraison."
       },
       {
         "q": "Comment obtenir un devis pour un déménagement Paris Marseille ?",
         "a": "Vous pouvez remplir le formulaire de demande de devis ou contacter Marne Transdem par téléphone. L’estimation prend en compte le volume, les adresses, les accès, les étages, la distance, la formule souhaitée et les besoins spécifiques comme l’emballage, le garde-meuble ou le monte-meuble."
+      },
+      {
+        "q": "Que préparer pour le stationnement à la livraison à Marseille ?",
+        "a": "Précisez l’adresse, les dimensions nécessaires au véhicule et les restrictions d’accès. La démarche municipale indique une demande complète 15 jours avant le déménagement et oriente séparément les aires piétonnes. Marne Transdem prend en charge la demande administrative selon la procédure applicable ; les frais éventuels, l’affichage et la signalisation sont à préciser au devis. Le dépôt ne vaut pas autorisation ni garantie de place libre."
       }
     ],
     "nearbySectors": [

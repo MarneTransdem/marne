@@ -1,0 +1,7 @@
+# Audit Paris–Marseille — 1 décembre 2026
+
+GSC Web 2–29 novembre : 25 impressions, 1 clic, position 44,2. Requêtes principales : déménagement de paris à marseille (6/0/40,0), déménagement paris marseille (6/0/54,7). Le clic n’est pas attribuable aux requêtes affichées. Aucun service Marseille vers Paris ajouté.
+Indexation vérifiée : indexée, dernier crawl 27 novembre 2026 à 04:14:12, smartphone ; récupération réussie, exploration/indexation autorisées, canoniques déclarée et choisie avec www. Sitemap reconnu, origine Longue distance.
+Lacunes : introduction unique générique avec promesse « sans faille », absence de liens contextuels de préparation et retour Longue distance. Corrections : relevés des deux accès, inventaire/calculateur et comparatif, calendrier confirmé sans durée garantie, stockage conditionnel, CTA formulaire ; responsabilités stationnement et électriques/fluides confirmées ; FAQ cohérente. Lien entrant Longue distance déjà présent, conservé sans duplication.
+Source municipale consultée le 1 décembre : https://formulaires.mes-demarches.marseille.fr/autorisation-sur-la-voie-publique/demenagement/ — demande complète 15 jours avant, parcours distinct pour les aires piétonnes. Aucun prix fixe de transport ni groupage annoncé.
+Validation : TypeScript, audit:site, compilation et audits des 161 pages/126 fragments réussis. HTML ciblé : H1 unique, canonique, nouveaux contenus, liens contextuels, lien entrant et ancres cibles vérifiés. Modifications préexistantes sitemap et sectorMetadata exclues du commit.
