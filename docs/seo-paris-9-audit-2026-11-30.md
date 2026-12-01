@@ -1,0 +1,7 @@
+# Audit Paris 9 — 30 novembre 2026
+
+GSC Web 1–28 novembre : 57 impressions, 0 clic, position 42,4. Déménagement paris 9 : 32/0/38,6 ; déménageur paris 9 : 19/0/53,9 ; passage du mobilier par fenêtre à Paris : 4/0/22,3. Deux impressions de marque exclues de la justification commerciale.
+Indexation vérifiée : indexée ; dernier crawl 6 novembre 2026 à 18:59:21, smartphone. Récupération réussie, exploration/indexation autorisées, canoniques déclarée et choisie avec www. Sitemap reconnu ; origines Paris 17 et accueil sans www.
+Corrections confirmées : données de préparation pour un passage en façade absentes malgré une requête visible ; ajout dimensions/poids meuble, ouverture, hauteur, photos, obstacles, trajectoire et emprise à étudier. Aucune capacité ni faisabilité garantie. Stationnement : démarches Marne Transdem, frais/signalisation au devis, sans garantie. Déconnexion/reconnexion électrique et fluides au client. Lien parc monte-meubles, comparatif et formulaire ciblés par leurs ancres ; liens existants Paris 8/10/18 et Bureaux conservés. Liens entrants récents depuis Paris 8 et Paris 10 déjà présents, pas d’ajout redondant. Métadonnées déjà cohérentes conservées.
+Aucun nouveau délai ou tarif municipal annoncé, aucune promesse de levage autonome ou de passage universel.
+Validation le 1 décembre : TypeScript, audit:site, compilation et audit des 161 pages/126 fragments réussis. HTML ciblé : H1 unique, canonique, passage fenêtre, stationnement et liens présents ; trois ancres cibles vérifiées. Sitemap et sectorMetadata préexistants exclus du commit.
