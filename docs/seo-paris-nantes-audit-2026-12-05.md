@@ -1,0 +1,12 @@
+# Paris–Nantes — audit du 5 décembre 2026
+
+Search Console Web : 4 septembre–3 décembre, 164 impressions, 0 clic, position 40,3 ; déménagement paris nantes 72/0/39,3 et variante sans accents 17/0/35,6. Transporteur paris nantes 29/0/52,4 est plus ambigu ; sens inverse 23/0/42,3, sans ajout de service inverse. Du 6 novembre au 3 décembre : 0 impression et 0 clic affichés (position non interprétable sans impression). Pas de cause certaine déduite.
+
+Inspection : indexée ; dernier crawl 27 septembre 22:37:37, smartphone, récupération réussie, exploration et indexation autorisées ; canoniques déclarée et sélectionnée avec www ; sitemap reconnu, origine Longue distance. Copie explorée complète (~72 363 caractères), H1 unique et canonique. Le comparatif avec ancre est absent de la copie comme du contenu actuel. Pas de preuve d’un défaut de rendu ni d’une exclusion actuelle.
+
+Contenu actuel déjà utile sur les accès et la procédure nantaise : conservé. Corrections ciblées : titre et description orientés préparation/devis, responsabilité administrative Marne Transdem aux deux adresses, frais et signalisation au devis ; comparatif rapproché de l’inventaire, responsabilités électriques/fluides ; dates ou créneaux à confirmer sans réservation automatique ; stockage conditionnel et transports associés ; CTA ancré sur le formulaire et FAQ cohérentes. Aucun délai garanti de transport, groupage ou prix fixe ajouté.
+Maillage : lien entrant existant Longue distance vers Paris–Nantes et lien retour contextuel déjà présents, conservés sans duplication. Liens calculateur/comparatif/stockage/devis améliorés.
+Source officielle revérifiée le 5 décembre : https://metropole.nantes.fr/mes-services-mon-quotidien/reserver-un-stationnement-pour-travaux-ou-demenagement-a-nantes — minimum 14 jours pour demande ; accès en aire piétonne par borne avec numéro d’autorisation, règles propres à ces zones. Pas de tarif repris ni de délai de transport dérivé de cette démarche.
+Impact attendu : périmètre et préparation du devis plus clairs, liens contextuels utiles ; aucune promesse de gain de classement.
+
+Validation : TypeScript, audit:site, build et audits de 161 pages HTML et 126 fragments réussis. H1 unique, canonique, responsabilités, calendrier, liens réciproques Longue distance/Paris–Nantes et ancres cibles vérifiés dans le HTML généré. Modifications préexistantes sitemap et sectorMetadata exclues du commit.

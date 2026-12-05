@@ -8417,14 +8417,15 @@ export const sectorsData: Sector[] = [
     "slug": "paris-nantes",
     "name": "Paris Nantes",
     "type": "longue-distance",
-    "seoTitle": "Déménagement Paris Nantes | Marne Transdem",
-    "seoDescription": "Organisez votre déménagement de Paris vers Nantes avec Marne Transdem. Volume, emballage, transport longue distance, formules adaptées et devis personnalisé.",
+    "seoTitle": "Déménagement Paris–Nantes : devis | Marne Transdem",
+    "seoDescription": "Préparez votre déménagement de Paris vers Nantes : inventaire, accès, stationnement et prestations aux deux adresses. Demandez votre devis personnalisé.",
     "seoImage": null,
     "heroSubtitle": "Marne Transdem accompagne les particuliers et les entreprises dans leurs projets de déménagement depuis Paris ou l’Île-de-France vers Nantes, avec une organisation adaptée au volume, aux accès et à la distance.",
     "introParagraphs": [
       "Pour préparer votre <strong>déménagement de Paris vers Nantes</strong>, transmettez les adresses complètes et les conditions de manutention aux deux logements. À Nantes, indiquez notamment si l’entrée se situe dans une aire piétonne, si le véhicule peut approcher de l’immeuble et si les meubles passent dans l’escalier ou l’ascenseur. Pour une maison, ajoutez la largeur du portail et la distance de portage depuis la rue. Le trajet et l’organisation sont étudiés à partir de ces informations, sans se limiter à une distance moyenne entre les deux villes.",
-      "Nantes Métropole annonce un délai minimal de <strong>14 jours pour demander un emplacement de stationnement</strong> lors d’un déménagement à Nantes. Consultez la <a href=\"https://metropole.nantes.fr/mes-services-mon-quotidien/reserver-un-stationnement-pour-travaux-ou-demenagement-a-nantes\" class=\"text-accent hover:underline\">démarche officielle de réservation à Nantes</a> et confirmez qui s’occupe de l’autorisation, de la signalisation et des frais. En aire piétonne, la page précise des modalités particulières d’accès par les bornes et de stationnement : transmettez l’autorisation à l’équipe avant son arrivée. Si vous emménagez à Rezé, Saint-Herblain ou dans une autre commune voisine, vérifiez les démarches de cette commune.",
-      "Établissez ensuite un inventaire avec le <a href=\"/calculateur-volume\" class=\"text-accent hover:underline\">calculateur de volume</a>, en incluant les cartons, les meubles démontés et les affaires conservées dans les annexes. Comparez les <a href=\"/formules-demenagement\" class=\"text-accent hover:underline\">prestations d’emballage et de démontage des formules</a> pour préciser le périmètre du devis. Faites confirmer les dates de chargement et de livraison ainsi que la personne présente pour la remise des clés à Nantes. Si les deux logements ne sont pas disponibles aux mêmes dates, demandez une étude du <a href=\"/garde-meuble-paris\" class=\"text-accent hover:underline\">stockage intermédiaire</a> et des transports associés. Notre page <a href=\"/demenagement-longue-distance\" class=\"text-accent hover:underline\">déménagement longue distance</a> aide à préparer ces points avant votre <a href=\"/demande-de-devis\" class=\"text-accent hover:underline\">demande de devis Paris–Nantes</a>."
+      "Nantes Métropole annonce un délai minimal de <strong>14 jours pour demander un emplacement de stationnement</strong> lors d’un déménagement à Nantes. Consultez la <a href=\"https://metropole.nantes.fr/mes-services-mon-quotidien/reserver-un-stationnement-pour-travaux-ou-demenagement-a-nantes\" class=\"text-accent hover:underline\">démarche officielle de réservation à Nantes</a> pour préparer les pièces et les conditions applicables. Marne Transdem prend en charge la demande administrative au chargement et à la livraison ; les frais éventuels et l’organisation de la signalisation sont à préciser au devis. Le dépôt ne garantit ni l’autorisation ni la disponibilité de l’emplacement. En aire piétonne, la page précise des modalités particulières d’accès par les bornes et de stationnement : transmettez l’autorisation à l’équipe avant son arrivée. Si vous emménagez à Rezé, Saint-Herblain ou dans une autre commune voisine, vérifiez les démarches de cette commune.",
+      "Établissez un inventaire avec le <a href=\"/calculateur-volume\" class=\"text-accent hover:underline\">calculateur de volume en m³</a>, en incluant cartons, meubles et affaires des annexes. Complétez cette première estimation avec les dimensions des meubles encombrants. Comparez les <a href=\"/formules-demenagement#comparatif-formules\" class=\"text-accent hover:underline\">prestations d’emballage et de démontage des formules</a> avec cet inventaire pour préciser les tâches à déléguer. La déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge ; les prestations retenues figurent au devis.",
+      "Faites confirmer les dates ou créneaux de chargement en Île-de-France et de livraison à Nantes avant d’organiser votre déplacement et la remise des clés : la demande ne vaut pas réservation. Le calendrier dépend notamment du volume, des accès et de l’organisation retenue. Si les deux logements ne sont pas disponibles aux mêmes dates, faites étudier le <a href=\"/garde-meuble-paris\" class=\"text-accent hover:underline\">stockage intermédiaire avec enlèvement et restitution</a> : lieu, disponibilité, durée, accès aux biens et transports associés sont à confirmer. Retrouvez les points communs de préparation dans notre guide du <a href=\"/demenagement-longue-distance\" class=\"text-accent hover:underline\">déménagement longue distance</a>, puis transmettez vos adresses, votre inventaire et vos dates souhaitées dans votre <a href=\"/demande-de-devis#formulaire-devis\" class=\"text-accent hover:underline\">demande de devis Paris–Nantes</a>."
     ],
     "faqs": [
       {
@@ -8441,11 +8442,11 @@ export const sectorsData: Sector[] = [
       },
       {
         "q": "Quelle formule choisir pour un déménagement de Paris vers Nantes ?",
-        "a": "La formule dépend de votre budget, du temps disponible pour préparer vos cartons et du niveau d’accompagnement souhaité. La formule Économique convient si vous préparez une grande partie de vos affaires, la formule Standard offre un équilibre entre autonomie et accompagnement, et la formule Luxe permet de déléguer davantage selon la prestation choisie."
+        "a": "Comparez les tâches à partir du même inventaire. En Économique, vous préparez et déballez vos cartons et prenez en charge le démontage et le remontage ; les prestations supplémentaires de Standard et Luxe sont à préciser au devis. La déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge."
       },
       {
         "q": "Peut-on prévoir un garde-meuble lors d’un déménagement Paris Nantes ?",
-        "a": "Oui, une solution de stockage peut être utile si les dates de départ et d’arrivée ne coïncident pas, si vous réalisez des travaux ou si vous avez besoin d’une transition avant l’installation définitive."
+        "a": "Une solution peut être étudiée si les dates de sortie et d’entrée ne coïncident pas. Indiquez le volume et la durée envisagée ; faites confirmer le lieu de stockage, sa disponibilité, les conditions d’accès aux biens, les transports d’entrée et de sortie et les frais de restitution au devis."
       },
       {
         "q": "Comment obtenir un devis pour un déménagement Paris Nantes ?",
@@ -8453,11 +8454,15 @@ export const sectorsData: Sector[] = [
       },
       {
         "q": "Quand réserver le stationnement pour mon arrivée à Nantes ?",
-        "a": "Nantes Métropole demande une anticipation minimale de 14 jours pour réserver un emplacement. Préparez la date, l’adresse et les caractéristiques du véhicule avec le déménageur. Faites préciser qui effectue la demande et organise la signalisation, puis vérifiez les conditions et tarifs applicables dans la démarche officielle. La réservation à Nantes ne remplace pas celle éventuellement nécessaire au départ en région parisienne."
+        "a": "Nantes Métropole indique au minimum 14 jours pour demander un emplacement. Marne Transdem prend en charge la demande administrative au chargement et à la livraison. Les frais éventuels et l’organisation de la signalisation sont à préciser au devis selon les prescriptions reçues ; le dépôt ne vaut pas autorisation accordée. La démarche à Nantes ne remplace pas celle éventuellement nécessaire au départ en région parisienne."
       },
       {
         "q": "Comment organiser la livraison dans une aire piétonne de Nantes ?",
         "a": "Signalez cette configuration dès la demande de devis et de réservation. La démarche officielle prévoit un accès par la borne avec le numéro de l’autorisation communiqué à l’opérateur. L’emplacement retenu doit laisser libres les circulations et les accès. Transmettez les modalités validées au déménageur et indiquez la distance restante entre le véhicule et le logement."
+      },
+      {
+        "q": "La date de livraison à Nantes est-elle déduite du temps de route ?",
+        "a": "Non. Le volume, les temps de manutention, les accès et l’organisation du trajet sont aussi à prendre en compte. Indiquez vos dates souhaitées et les horaires possibles aux deux adresses, puis faites confirmer les créneaux de chargement et de livraison avant d’organiser votre déplacement ou la remise des clés."
       }
     ],
     "nearbySectors": [
