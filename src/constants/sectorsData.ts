@@ -6841,18 +6841,20 @@ export const sectorsData: Sector[] = [
     "slug": "vanves",
     "name": "Vanves",
     "type": "local",
-    "seoTitle": "Déménagement Vanves | Marne Transdem",
-    "seoDescription": "Préparez votre déménagement à Vanves avec Marne Transdem. Services pour particuliers et entreprises, formules adaptées, monte-meuble, garde-meuble et devis personnalisé.",
+    "seoTitle": "Déménagement Vanves (92170) : devis | Marne Transdem",
+    "seoDescription": "Préparez votre déménagement à Vanves : volume, accès et stationnement. Comparez les prestations et demandez un devis gratuit adapté à votre logement.",
     "seoImage": null,
-    "heroSubtitle": "Marne Transdem accompagne les particuliers et les entreprises dans leurs projets de déménagement à Vanves, avec une organisation adaptée aux appartements, studios, résidences et commerces du sud-ouest parisien.",
+    "heroSubtitle": "Appartement, studio ou maison à Vanves : préparez les deux adresses, votre inventaire et les accès pour obtenir un devis adapté à votre déménagement.",
     "introParagraphs": [
-      "Ville dense, dynamique et idéalement située dans les Hauts-de-Seine, Vanves profite d'une proximité immédiate avec Paris 15e, Issy-les-Moulineaux, Malakoff, Montrouge et Clamart. Ce secteur du sud-ouest parisien est particulièrement prisé par les familles, les actifs et les étudiants.",
-      "Pour votre transfert de bureaux ou de commerce à Vanves, indiquez les créneaux d’accès au départ et à l’arrivée, les possibilités de chargement et les biens à démonter. Repérez la destination des cartons et des postes de travail. Les opérations informatiques et la remise en service doivent être organisées avec les intervenants concernés."
+      "Pour votre <strong>déménagement à Vanves (92170)</strong>, décrivez les accès du logement de départ et de celui d’arrivée. En appartement, relevez les étages, les dimensions de l’ascenseur et les passages dans les parties communes ; ajoutez les consignes du gardien ou du syndic. Pour une maison, précisez les marches, la largeur du portail et la distance depuis la rue. Incluez la cave, le garage ou les autres annexes lorsqu’ils font partie du transport.",
+      "Pour le camion, consultez la <a href=\"https://www.vanves.fr/effectuez-une-demande-davis-de-demenagement/\" class=\"text-accent hover:underline\">demande municipale d’avis ou d’arrêté de déménagement à Vanves</a>. La Ville demande de déposer la demande d’arrêté au moins <strong>dix jours ouvrés</strong> avant l’opération, hors week-ends et jours fériés. Elle précise que le stationnement doit être payé pour chaque véhicule utilisé, avec un arrêté comme avec un avis. Un simple avis tardif ne permet pas de faire enlever un véhicule resté garé. Marne Transdem prend en charge les demandes administratives nécessaires au stationnement au chargement et à la livraison selon les procédures applicables à chaque adresse. Les frais éventuels et l’organisation de la signalisation sont à préciser au devis ; le dépôt d’une demande ne garantit ni l’autorisation ni un emplacement libre.",
+      "Dressez l’inventaire des meubles et cartons avec le <a href=\"/calculateur-volume\" class=\"text-accent hover:underline\">calculateur de volume en m³</a>. Ajoutez les dimensions des meubles encombrants, puis consultez le <a href=\"/formules-demenagement#comparatif-formules\" class=\"text-accent hover:underline\">comparatif des prestations Économique, Standard et Luxe</a> pour répartir l’emballage, le déballage et le démontage. La déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge. Si les passages intérieurs sont insuffisants, faites étudier un <a href=\"/location-monte-meuble-paris\" class=\"text-accent hover:underline\">monte-meuble</a> selon la façade, les ouvertures, les obstacles et l’espace au sol. Son utilisation doit être signalée dans la demande municipale.",
+      "Pour un transfert professionnel à Vanves, indiquez les créneaux d’accès aux deux sites et repérez la destination des cartons et des postes de travail. La page <a href=\"/transfert-bureaux-paris\" class=\"text-accent hover:underline\">transfert de bureaux</a> détaille cette préparation ; les opérations informatiques et la remise en service restent à organiser avec vos équipes ou votre prestataire. Pour un trajet vers <a href=\"/demenagement-paris-15\" class=\"text-accent hover:underline\">Paris 15e</a> ou une autre commune des <a href=\"/demenagement-hauts-de-seine\" class=\"text-accent hover:underline\">Hauts-de-Seine</a>, vérifiez séparément les accès et le stationnement à destination. Transmettez vos deux adresses, la période envisagée, l’inventaire et les tâches à déléguer pour <a href=\"/demande-de-devis#formulaire-devis\" class=\"text-accent hover:underline\">demander votre devis de déménagement à Vanves</a>."
     ],
     "faqs": [
       {
         "q": "Comment organiser un déménagement à Vanves ?",
-        "a": "Un déménagement à Vanves demande d'anticiper le volume, les accès, les étages, les éventuels ascenseurs, le stationnement et la préparation des cartons. Dans une ville dense et proche de Paris, il est important d'évaluer les accès de l'immeuble, les caves, les parkings et les meubles volumineux. Marne Transdem vous accompagne pour définir une organisation adaptée à votre logement, à vos biens et au niveau d'accompagnement souhaité."
+        "a": "Préparez les deux adresses, l’inventaire et la période souhaitée. Relevez les étages, les dimensions des ascenseurs, les marches, les passages et la distance entre l’entrée et le camion. Incluez les annexes concernées et les biens encombrants. Signalez les consignes d’accès du bâtiment et les tâches d’emballage ou de démontage à déléguer."
       },
       {
         "q": "Marne Transdem intervient-elle à Vanves et dans les villes proches ?",
@@ -6864,11 +6866,15 @@ export const sectorsData: Sector[] = [
       },
       {
         "q": "Quelle formule choisir pour un déménagement à Vanves ?",
-        "a": "La formule dépend de votre budget, du temps disponible pour préparer vos cartons et du niveau d'accompagnement souhaité. La formule Économique convient si vous préparez une grande partie de vos affaires, la formule Standard offre un équilibre entre autonomie et accompagnement, et la formule Luxe permet de déléguer davantage selon la prestation choisie."
+        "a": "Comparez les prestations à partir de votre inventaire. En Économique, vous emballez et déballez tous vos cartons et vous démontez et remontez votre mobilier. La formule Standard ajoute l’emballage et le déballage du fragile et le démontage/remontage retenus au devis. La formule Luxe ajoute l’emballage de tous vos biens ; le déballage complet est sur demande. Les déconnexions et reconnexions électriques et de fluides restent à votre charge."
       },
       {
         "q": "Comment obtenir un devis pour un déménagement à Vanves ?",
         "a": "Vous pouvez remplir le formulaire de demande de devis ou contacter Marne Transdem par téléphone. L'estimation prend en compte le volume, les adresses, les accès, les étages, la formule souhaitée et les besoins spécifiques comme l'emballage, le garde-meuble ou le monte-meuble."
+      },
+      {
+        "q": "Qui s’occupe de la demande de stationnement à Vanves ?",
+        "a": "Marne Transdem prend en charge les demandes administratives nécessaires aux deux adresses, selon les procédures locales. À Vanves, la demande d’arrêté doit être déposée au moins dix jours ouvrés avant l’opération. La Ville précise que le stationnement est à payer pour chaque véhicule, avec un arrêté ou un avis. Les frais éventuels et la signalisation sont à préciser au devis ; la demande ne garantit pas une autorisation ni une place libre."
       }
     ],
     "nearbySectors": [
