@@ -8294,18 +8294,20 @@ export const sectorsData: Sector[] = [
     "slug": "paris-montpellier",
     "name": "Paris Montpellier",
     "type": "longue-distance",
-    "seoTitle": "Déménagement Paris Montpellier | Marne Transdem",
-    "seoDescription": "Organisez votre déménagement de Paris vers Montpellier avec Marne Transdem. Volume, emballage, transport longue distance, formules adaptées et devis personnalisé.",
+    "seoTitle": "Déménagement Paris–Montpellier : devis | Marne Transdem",
+    "seoDescription": "Préparez votre déménagement Paris–Montpellier : inventaire, accès et prestations à comparer. Demandez votre devis gratuit à Marne Transdem pour ce trajet.",
     "seoImage": null,
-    "heroSubtitle": "Marne Transdem accompagne les particuliers et les entreprises dans leurs projets de déménagement depuis Paris ou l’Île-de-France vers Montpellier, avec une organisation adaptée au volume, aux accès, à la distance et au niveau d’accompagnement souhaité.",
+    "heroSubtitle": "De Paris ou d’Île-de-France vers Montpellier : préparez les deux adresses, votre inventaire et les dates souhaitées pour un devis adapté à votre déménagement.",
     "introParagraphs": [
-      "Un déménagement entre Paris et Montpellier demande une préparation sérieuse, car il s’agit d’un trajet longue distance vers le sud de la France. La traversée de l'Hexagone vers l'<span class=\"font-bold text-brand-900\">Occitanie</span> nécessite une organisation rigoureuse du volume, de la protection des biens et de la logistique de transport pour votre <span class=\"font-bold text-brand-900\">déménagement Paris Montpellier</span>.",
-      "Qu'il s'agisse d'un <span class=\"font-bold text-slate-700 tracking-tight\">départ depuis Paris</span> ou au <span class=\"font-bold text-slate-700 tracking-tight italic\">départ de la région parisienne</span>, Marne Transdem assure l'acheminement de vos <span class=\"font-bold text-slate-700 tracking-tight\">meubles</span>, <span class=\"font-bold text-slate-700 tracking-tight\">cartons</span> et objets fragiles vers le <span class=\"font-bold text-brand-900 italic\">sud de la France</span>. Nous étudions chaque détail logistique, de la distance importante entre les deux adresses aux contraintes d'accès à l'arrivée à <span class=\"font-bold text-brand-900 tracking-tight italic\">Montpellier</span>."
+      "Pour votre <strong>déménagement de Paris vers Montpellier</strong>, distinguez les dates souhaitées de chargement, de remise des clés et de livraison. Prévoyez une personne pour accueillir l’équipe à destination et communiquez les horaires d’accès des deux logements ou locaux. Le temps de route ne suffit pas à fixer la durée de l’opération : les créneaux sont à confirmer avec l’équipe avant d’organiser votre déplacement personnel. Notre page <a href=\"/demenagement-longue-distance\" class=\"text-accent hover:underline\">déménagement longue distance depuis Paris</a> présente les points communs à préparer pour ce type de trajet.",
+      "À Montpellier, précisez si votre adresse se situe dans une aire piétonne, par exemple dans l’Écusson ou à Antigone. La <a href=\"https://www.montpellier.fr/vie-quotidienne/vivre-ici/se-deplacer-aire-pietonne-montpellier\" class=\"text-accent hover:underline\">Ville détaille les demandes d’accès temporaire pour un déménagement</a> : demande sept jours auparavant et accès de deux jours maximum, de 7 h à 20 h. Il s’agit de conditions d’accès, pas d’un délai de livraison. Le stationnement en aire piétonne est interdit ; seul un arrêt limité est possible pour les véhicules autorisés. Faites confirmer les conditions applicables à votre adresse et au véhicule prévu. Marne Transdem prend en charge les demandes administratives nécessaires au stationnement au chargement et à la livraison selon les procédures locales ; les frais éventuels et la signalisation sont à préciser au devis, sans autorisation ni emplacement libre garantis.",
+      "Recensez meubles, cartons et biens des annexes avec le <a href=\"/calculateur-volume\" class=\"text-accent hover:underline\">calculateur de volume en m³</a>. Ajoutez les dimensions des meubles encombrants, les étages, les ascenseurs et la distance de portage aux deux adresses. Comparez les <a href=\"/formules-demenagement#comparatif-formules\" class=\"text-accent hover:underline\">prestations Économique, Standard et Luxe</a> sur ce même inventaire pour répartir l’emballage, le déballage et le démontage. La déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge. Signalez les passages difficiles : un <a href=\"/location-monte-meuble-paris\" class=\"text-accent hover:underline\">monte-meuble</a> dépend d’une étude des ouvertures, des obstacles, de l’espace au sol et des autorisations nécessaires.",
+      "Si le logement de Montpellier n’est pas disponible au départ, faites étudier un <a href=\"/garde-meuble-paris\" class=\"text-accent hover:underline\">stockage intermédiaire</a>. La disponibilité, la durée, les conditions d’accès aux biens et les transports vers le stockage puis vers le logement final sont à confirmer au devis. Pour <a href=\"/demande-de-devis#formulaire-devis\" class=\"text-accent hover:underline\">demander votre devis Paris–Montpellier</a>, transmettez ces éléments avec vos deux adresses et la période envisagée. Le prix dépend du volume, des accès, des prestations et de l’organisation retenue ; le seul trajet ne détermine pas un tarif fixe."
     ],
     "faqs": [
       {
         "q": "Comment organiser un déménagement de Paris vers Montpellier ?",
-        "a": "Un déménagement de Paris vers Montpellier demande d’anticiper le volume, les accès au départ et à l’arrivée, la distance, les cartons, les meubles volumineux, les objets fragiles et la formule souhaitée. Marne Transdem vous accompagne pour préparer une organisation adaptée à votre projet."
+        "a": "Réunissez les deux adresses complètes, l’inventaire et les dates souhaitées de chargement et de livraison. Signalez les contraintes de remise des clés, les horaires d’accès, les étages et la distance de portage. À Montpellier, précisez notamment si l’adresse est en aire piétonne afin d’étudier les démarches nécessaires. Faites confirmer le calendrier avec l’équipe."
       },
       {
         "q": "Marne Transdem propose-t-elle des déménagements depuis l’Île-de-France vers Montpellier ?",
@@ -8317,15 +8319,19 @@ export const sectorsData: Sector[] = [
       },
       {
         "q": "Quelle formule choisir pour un déménagement de Paris vers Montpellier ?",
-        "a": "La formule dépend de votre budget, du temps disponible pour préparer vos cartons et du niveau d’accompagnement souhaité. La formule Économique convient si vous préparez une grande partie de vos affaires, la formule Standard offre un équilibre entre autonomie et accompagnement, et la formule Luxe permet de déléguer davantage selon la prestation choisie."
+        "a": "Comparez les prestations sur le même inventaire. En Économique, vous préparez et déballez tous vos cartons et vous démontez et remontez votre mobilier. La formule Standard ajoute l’emballage et le déballage du fragile ainsi que le démontage et le remontage du mobilier retenus au devis. La formule Luxe ajoute l’emballage de tous vos biens ; le déballage complet est sur demande. Les déconnexions et reconnexions électriques et de fluides restent à votre charge."
       },
       {
         "q": "Peut-on prévoir un garde-meuble lors d’un déménagement Paris Montpellier ?",
-        "a": "Oui, une solution de stockage peut être utile si les dates de départ et d’arrivée ne coïncident pas, si vous réalisez des travaux ou si vous avez besoin d’une transition avant l’installation définitive."
+        "a": "Un stockage intermédiaire peut être étudié si les dates des deux logements ne coïncident pas. Faites confirmer la disponibilité, la durée, les modalités d’accès aux biens et les transports d’entrée et de sortie. Ces prestations doivent figurer au devis ; ne présumez pas d’un dépôt situé à Montpellier ni d’un accès libre aux biens."
       },
       {
         "q": "Comment obtenir un devis pour un déménagement Paris Montpellier ?",
         "a": "Vous pouvez remplir le formulaire de demande de devis ou contacter Marne Transdem par téléphone. L’estimation prend en compte le volume, les adresses, les accès, les étages, la distance, la formule souhaitée et les besoins spécifiques comme l’emballage, le garde-meuble ou le monte-meuble."
+      },
+      {
+        "q": "Peut-on déduire la date de livraison du temps de route Paris–Montpellier ?",
+        "a": "Non. Le chargement, les accès, le volume, les opérations de manutention et l’organisation retenue influencent le calendrier. Communiquez les dates impératives et les créneaux autorisés aux deux adresses, puis faites confirmer les dates de chargement et de livraison avant de réserver votre propre déplacement."
       }
     ],
     "nearbySectors": [
