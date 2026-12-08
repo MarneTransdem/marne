@@ -7790,14 +7790,15 @@ export const sectorsData: Sector[] = [
     "slug": "paris-bordeaux",
     "name": "Paris Bordeaux",
     "type": "longue-distance",
-    "seoTitle": "Déménagement Paris Bordeaux | Marne Transdem",
-    "seoDescription": "Organisez votre déménagement de Paris vers Bordeaux avec Marne Transdem. Volume, emballage, transport longue distance, formules adaptées et devis personnalisé.",
+    "seoTitle": "Déménagement Paris–Bordeaux : devis | Marne Transdem",
+    "seoDescription": "Préparez votre déménagement de Paris vers Bordeaux : volume, accès, stationnement et prestations à définir. Demandez votre devis gratuit à Marne Transdem.",
     "seoImage": null,
-    "heroSubtitle": "Marne Transdem accompagne les particuliers et les entreprises dans leurs projets de déménagement depuis Paris ou l’Île-de-France vers Bordeaux, avec une organisation adaptée à la distance.",
+    "heroSubtitle": "De Paris ou d’Île-de-France vers Bordeaux : préparez les accès, votre inventaire et les dates souhaitées pour un devis adapté à votre déménagement.",
     "introParagraphs": [
       "Votre <strong>déménagement de Paris vers Bordeaux</strong> doit tenir compte du lieu précis de déchargement. Transmettez l’adresse bordelaise, les étages, les dimensions de l’ascenseur et des passages, ainsi que la distance entre le camion et l’entrée. Signalez une rue piétonne, des bornes d’accès ou la présence d’une ligne de tramway. Si votre nouveau logement se trouve à Mérignac, Pessac ou dans une autre commune voisine, vérifiez ses démarches propres : celles de Bordeaux ne s’appliquent pas automatiquement à toute la métropole.",
-      "La Ville de Bordeaux demande de déposer la <strong>demande de stationnement pour déménagement au moins 11 jours avant</strong>. La demande d’occupation est gratuite, mais le stationnement reste à régler si la rue est payante. Consultez la <a href=\"https://www.bordeaux.fr/comment-stationner-pendant-un-demenagement-a-bordeaux\" class=\"text-accent hover:underline\">démarche officielle de stationnement pour un déménagement à Bordeaux</a> pour les modalités actualisées. Le secteur piéton, l’utilisation d’un monte-meuble ou le besoin de bloquer la circulation doivent être signalés dans la demande. Définissez avec le déménageur qui réalise cette démarche et quels frais figurent au devis.",
-      "Pour préparer votre budget Paris–Bordeaux, partez d’un inventaire incluant cave, garage et mobilier extérieur avec le <a href=\"/calculateur-volume\" class=\"text-accent hover:underline\">calculateur de volume</a>. Comparez ensuite les tâches d’emballage et de démontage dans les <a href=\"/formules-demenagement\" class=\"text-accent hover:underline\">formules de déménagement</a>. Si un meuble ne passe pas par les accès, faites étudier la faisabilité du <a href=\"/location-monte-meuble-paris\" class=\"text-accent hover:underline\">monte-meuble</a> aux adresses concernées. Précisez vos dates impératives et la remise des clés dans votre <a href=\"/demande-de-devis\" class=\"text-accent hover:underline\">demande de devis Paris–Bordeaux</a> ; le guide du <a href=\"/demenagement-longue-distance\" class=\"text-accent hover:underline\">déménagement longue distance</a> présente les points à confirmer pour coordonner chargement et livraison."
+      "La Ville de Bordeaux demande de déposer la <strong>demande de stationnement pour déménagement au moins 11 jours avant</strong>. La demande d’occupation est gratuite, mais le stationnement reste à régler si la rue est payante. Consultez la <a href=\"https://www.bordeaux.fr/le-stationnement-pour-un-demenagement-a-bordeaux\" class=\"text-accent hover:underline\">démarche officielle de stationnement pour un déménagement à Bordeaux</a> pour les modalités actualisées. Le secteur piéton, l’utilisation d’un monte-meuble ou le besoin de bloquer la circulation doivent être signalés dans la demande. Marne Transdem prend en charge les démarches administratives de stationnement au chargement et à la livraison, selon la procédure applicable à chaque commune. Les frais éventuels et l’organisation de la signalisation sont à préciser au devis ; la démarche ne garantit ni autorisation accordée ni emplacement libre.",
+      "Pour préparer votre budget Paris–Bordeaux, partez d’un inventaire incluant cave, garage et mobilier extérieur avec le <a href=\"/calculateur-volume\" class=\"text-accent hover:underline\">calculateur de volume en m³</a>. Comparez ensuite les tâches d’emballage et de démontage dans le <a href=\"/formules-demenagement#comparatif-formules\" class=\"text-accent hover:underline\">comparatif des formules de déménagement</a>. La déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge. Si un meuble ne passe pas par les accès, faites étudier la faisabilité du <a href=\"/location-monte-meuble-paris#parc-monte-meubles\" class=\"text-accent hover:underline\">monte-meuble</a> aux adresses concernées, selon les ouvertures, la hauteur, l’emprise au sol et les autorisations.",
+      "Distinguez vos dates impératives des périodes flexibles : fin du bail, état des lieux, remise des clés et disponibilité du logement bordelais. Faites confirmer le calendrier de chargement et de livraison avant de réserver votre propre trajet ; la durée de route ne suffit pas à fixer celle du déménagement. Le guide du <a href=\"/demenagement-longue-distance\" class=\"text-accent hover:underline\">déménagement longue distance</a> détaille les points à coordonner. Si les logements ne sont pas disponibles aux mêmes dates, faites étudier un <a href=\"/garde-meuble-paris\" class=\"text-accent hover:underline\">stockage avec enlèvement et restitution</a> : disponibilité, lieu, durée et transports associés doivent être précisés au devis. Transmettez ces informations dans votre <a href=\"/demande-de-devis#formulaire-devis\" class=\"text-accent hover:underline\">demande de devis Paris–Bordeaux</a>."
     ],
     "faqs": [
       {
@@ -7814,11 +7815,11 @@ export const sectorsData: Sector[] = [
       },
       {
         "q": "Quelle formule choisir pour un déménagement de Paris vers Bordeaux ?",
-        "a": "La formule dépend de votre budget, du temps disponible pour préparer vos cartons et du niveau d’accompagnement souhaité. La formule Économique convient si vous préparez une grande partie de vos affaires, la formule Standard offre un équilibre entre autonomie et accompagnement, et la formule Luxe permet de déléguer davantage selon la prestation choisie."
+        "a": "Choisissez selon les tâches que vous souhaitez préparer vous-même : cartons, fragile et démontage du mobilier. Le comparatif détaille les formules Économique, Standard et Luxe ; le devis précise les prestations retenues. La déconnexion et la reconnexion des appareils électriques et des fluides restent à votre charge."
       },
       {
         "q": "Peut-on prévoir un garde-meuble lors d’un déménagement Paris Bordeaux ?",
-        "a": "Oui, une solution de stockage peut être utile si les dates de départ et d’arrivée ne coïncident pas, si vous réalisez des travaux ou si vous avez besoin d’une transition avant l’installation définitive."
+        "a": "Une solution de stockage peut être étudiée si les dates de départ et de mise à disposition du logement ne coïncident pas. Indiquez les biens concernés, le volume, la durée envisagée et les dates souhaitées d’enlèvement et de restitution. Le lieu, la disponibilité, les modalités d’accès aux affaires et les frais des transports et du stockage sont à confirmer pour votre projet."
       },
       {
         "q": "Comment obtenir un devis pour un déménagement Paris Bordeaux ?",
@@ -7826,11 +7827,15 @@ export const sectorsData: Sector[] = [
       },
       {
         "q": "La réservation de stationnement pour déménager à Bordeaux est-elle gratuite ?",
-        "a": "La Ville indique que la demande d’occupation exceptionnelle de l’espace public est gratuite. Le stationnement doit toutefois être payé pour la durée de l’opération si l’adresse se trouve dans une rue payante. La demande doit être déposée au moins 11 jours avant le déménagement. Consultez les conditions municipales actualisées et précisez au devis la personne chargée des démarches et des frais."
+        "a": "La Ville indique que la demande d’occupation exceptionnelle de l’espace public est gratuite. Le stationnement doit toutefois être payé pour la durée de l’opération dans une rue payante. La demande doit être déposée au moins 11 jours avant le déménagement. Marne Transdem prend en charge les démarches administratives au départ et à l’arrivée selon les règles de chaque commune ; les frais et la signalisation sont à préciser au devis."
       },
       {
         "q": "Que prévoir si mon logement bordelais est en secteur piéton ?",
         "a": "Signalez le secteur piéton dans la demande municipale. La Ville prévoit, après validation, une carte d’accès à retirer selon les modalités indiquées sur sa page dédiée au déménagement. Organisez cette récupération avant l’arrivée du camion. Transmettez aussi au déménageur les contraintes de la rue et les conditions d’accès au logement pour préparer le déchargement."
+      },
+      {
+        "q": "Quel calendrier prévoir pour un déménagement de Paris vers Bordeaux ?",
+        "a": "Indiquez les dates souhaitées de chargement et de livraison, la remise des clés et les contraintes impératives. Le calendrier est à confirmer avec notre équipe selon le volume, les accès et les prestations retenues. La durée du trajet routier ne constitue pas un délai de livraison garanti. Précisez aussi qui pourra accueillir l’équipe au déchargement."
       }
     ],
     "nearbySectors": [
