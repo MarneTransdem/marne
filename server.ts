@@ -97,13 +97,6 @@ async function generateServerPdfBuffer(type: PdfDocumentType, data: unknown): Pr
   return generatePdfBuffer(type, data);
 }
 
-function getGeneratedDocsRoot(): string {
-  return path.resolve(
-    process.cwd(),
-    process.env.NODE_ENV === "production" ? "dist/generated_docs" : "public/generated_docs",
-  );
-}
-
 type CrmRoleKey = 'gerant' | 'secretaire' | 'commercial' | 'chef_equipe';
 
 type AdminActor = {
@@ -879,20 +872,12 @@ async function startServer() {
       const crypto = await import("crypto");
       const hash = crypto.createHash("sha256").update(buffer).digest("hex");
 
-      const fs = await import("fs");
-      const dir = getGeneratedDocsRoot();
-      if (!fs.existsSync(dir)) {
-        fs.mkdirSync(dir, { recursive: true });
-      }
-
+      // Client documents are returned to the authenticated caller only, never written to a public folder.
       const localFileName = `${type}_${data.id}_${hash.substring(0, 10)}.pdf`;
-      const localFilePath = path.join(dir, localFileName);
-      fs.writeFileSync(localFilePath, buffer);
-
-      const url = `/generated_docs/${localFileName}`;
+      res.setHeader("Cache-Control", "private, no-store");
+      res.setHeader("X-Robots-Tag", "noindex, nofollow");
       res.json({
         success: true,
-        url,
         hash,
         fileName: localFileName,
         mimeType: "application/pdf",
@@ -1815,13 +1800,19 @@ Retournez les résultats strictement au format JSON selon le schéma demandé.`
     },
   }));
 
-  app.use("/generated_docs", express.static(getGeneratedDocsRoot(), {
-    fallthrough: false,
-    setHeaders: (res) => {
-      res.setHeader("Cache-Control", "private, no-store");
-      res.setHeader("Content-Type", "application/pdf");
-    },
-  }));
+  // Former public folder of generated quotes and invoices: never served again.
+  app.use("/generated_docs", (req, res) => {
+    res.setHeader("Cache-Control", "no-store");
+    res.setHeader("X-Robots-Tag", "noindex, nofollow");
+    res.status(404).type("text/plain").send("Not found");
+  });
+
+  // Source maps are not published.
+  app.use((req, res, next) => {
+    if (!req.path.endsWith(".map")) return next();
+    res.setHeader("X-Robots-Tag", "noindex, nofollow");
+    res.status(404).type("text/plain").send("Not found");
+  });
 
   // Vite middleware for development
   if (process.env.NODE_ENV !== "production") {

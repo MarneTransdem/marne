@@ -10,3 +10,7 @@ coverage/
 !.env.example
 functions/lib/*
 !functions/lib/pdf-helper.js
+
+# Documents clients generes (jamais publics)
+public/generated_docs/
+dist/generated_docs/

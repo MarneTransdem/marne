@@ -89,7 +89,7 @@ export default defineConfig(({mode}) => {
     build: {
       manifest: true,
       target: 'es2022',
-      sourcemap: 'hidden',
+      sourcemap: false,
       cssCodeSplit: true,
       chunkSizeWarningLimit: 800,
       rollupOptions: {
